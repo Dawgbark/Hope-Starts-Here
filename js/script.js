@@ -99,3 +99,32 @@ const year = document.getElementById("year");
 if (year) {
   year.textContent = new Date().getFullYear();
 }
+/* ========================================
+   FAQ ACCORDION
+======================================== */
+
+const faqItems = document.querySelectorAll(
+  ".faq-list details"
+);
+
+faqItems.forEach((faq) => {
+
+  faq.addEventListener("toggle", () => {
+
+    if (faq.open) {
+
+      faqItems.forEach((otherFaq) => {
+
+        if (otherFaq !== faq) {
+
+          otherFaq.removeAttribute("open");
+
+        }
+
+      });
+
+    }
+
+  });
+
+});
