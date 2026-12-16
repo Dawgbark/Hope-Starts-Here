@@ -952,3 +952,105 @@ footer .small {
   }
 
 }
+/* ========================================
+   FREQUENTLY ASKED QUESTIONS
+======================================== */
+
+.faq-list {
+
+  margin-top: 30px;
+
+}
+
+.faq-list details {
+
+  background: var(--paper);
+
+  border: 1px solid var(--line);
+
+  border-left: 3px solid var(--teal);
+
+  margin-bottom: 12px;
+
+  padding: 20px;
+
+  transition: background 0.2s ease;
+
+}
+
+.faq-list summary {
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  line-height: 1.5;
+
+  color: var(--ink);
+
+}
+
+.faq-list summary:hover {
+
+  color: var(--teal);
+
+}
+
+.faq-list details[open] {
+
+  background: var(--ivory);
+
+  border-left-color: var(--gold);
+
+}
+
+.faq-list details[open] summary {
+
+  color: var(--teal);
+
+  margin-bottom: 15px;
+
+}
+
+.faq-list details p {
+
+  line-height: 1.8;
+
+  margin-bottom: 12px;
+
+}
+
+.faq-list details ul {
+
+  padding-left: 25px;
+
+  margin-bottom: 15px;
+
+}
+
+.faq-list details a {
+
+  margin-top: 8px;
+
+}
+
+
+/* MOBILE FAQ STYLING */
+
+@media (max-width: 600px) {
+
+  .faq-list details {
+
+    padding: 16px;
+
+  }
+
+  .faq-list summary {
+
+    font-size: 15px;
+
+  }
+
+}
